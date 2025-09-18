@@ -1,409 +1,1364 @@
 {
-    "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.items.schema.json",
-    "data": [
-        {
-            "name": "Jill",
-            "category": [
-                "Characters",
-                "Left Side"
-            ],
-            "value": {"star": 5, "coins": 3},
-            "progression": true
-        },
-        {
-            "name": "Shuma-Gorath",
-            "category": [
-                "Characters",
-                "Right Side"
-            ],
-            "value": {"star": 5},
-            "progression": true
-        },
-        {
-            "name": "Nemesis T-Type",
-            "category": [
-                "Characters",
-                "Left Side"
-            ],
-            "value": {"coins": 7},
-        "progression": true
-        },
-        {
-            "name": "Firebrand",
-            "category": [
-                "Characters",
-                "Left Side"
-            ],
-            "progression": true
-        },
-        {
-            "name": "Strider Hiryu",
-            "category": [
-                "Characters",
-                "Left Side"
-            ],
-            "progression": true
-        },
-        {
-            "name": "Phoenix Wright",
-            "category": [
-                "Characters",
-                "Left Side"
-            ],
-            "progression": true
-        },
-        {
-            "name": "Nova",
-            "category": [
-                "Characters",
-                "Right Side"
-            ],
-            "progression": true
-        },
-        {
-            "name": "Ghost Rider",
-            "category": [
-                "Characters",
-                "Right Side"
-            ],
-            "progression": true
-        },
-        {
-            "name": "Hawkeye",
-            "category": [
-                "Characters",
-                "Right Side"
-            ],
-            "progression": true
-        },
-        {
-            "name": "Doctor Strange",
-            "category": [
-                "Characters",
-                "Right Side"
-            ],
-            "progression": true
-        },
-        {
-            "name": "Chris",
-            "category": [
-                "Characters",
-                "Left Side"
-            ],
-            "progression": true
-        },
-        {
-            "name": "Arthur",
-            "category": [
-                "Characters",
-                "Left Side"
-            ],
-            "progression": true
-        },
-        {
-            "name": "Frank West",
-            "category": [
-                "Characters",
-                "Left Side"
-            ],
-            "progression": true
-        },
-        {
-            "name": "Vergil",
-            "category": [
-                "Characters",
-                "Left Side"
-            ],
-            "progression": true
-        },
-        {
-            "name": "Iron Fist",
-            "category": [
-                "Characters",
-                "Right Side"
-            ],
-            "progression": true
-        },
-        {
-            "name": "Rocket Raccoon",
-            "category": [
-                "Characters",
-                "Right Side"
-            ],
-            "progression": true
-        },
-        {
-            "name": "Captain America",
-            "category": [
-                "Characters",
-                "Right Side"
-            ],
-            "progression": true
-        },
-        {
-            "name": "Dormammu",
-            "category": [
-                "Characters",
-                "Right Side"
-            ],
-            "progression": true
-        },
-        {
-            "name": "Wesker",
-            "category": [
-                "Characters",
-                "Left Side"
-            ],
-            "progression": true
-        },
-        {
-            "name": "Zero",
-            "category": [
-                "Characters",
-                "Left Side"
-            ],
-            "progression": true
-        },
-        {
-            "name": "Ryu",
-            "category": [
-                "Characters",
-                "Left Side"
-            ],
-            "progression": true
-        },
-        {
-            "name": "Dante",
-            "category": [
-                "Characters",
-                "Left Side"
-            ],
-            "progression": true
-        },
-        {
-            "name": "Deadpool",
-            "category": [
-                "Characters",
-                "Right Side"
-            ],
-            "progression": true
-        },
-        {
-            "name": "Wolverine",
-            "category": [
-                "Characters",
-                "Right Side"
-            ],
-            "progression": true
-        },
-        {
-            "name": "Iron Man",
-            "category": [
-                "Characters",
-                "Right Side"
-            ],
-            "progression": true
-        },
-        {
-            "name": "Doctor Doom",
-            "category": [
-                "Characters",
-                "Right Side"
-            ],
-            "progression": true
-        },
-        {
-            "name": "Morrigan",
-            "category": [
-                "Characters",
-                "Left Side"
-            ],
-            "progression": true
-        },
-        {
-            "name": "Tron",
-            "category": [
-                "Characters",
-                "Left Side"
-            ],
-            "progression": true
-        },
-        {
-            "name": "Chun-Li",
-            "category": [
-                "Characters",
-                "Left Side"
-            ],
-            "progression": true
-        },
-        {
-            "name": "Trish",
-            "category": [
-                "Characters",
-                "Left Side"
-            ],
-            "progression": true
-        },
-        {
-            "name": "X-23",
-            "category": [
-                "Characters",
-                "Right Side"
-            ],
-            "progression": true
-        },
-        {
-            "name": "Storm",
-            "category": [
-                "Characters",
-                "Right Side"
-            ],
-            "progression": true
-        },
-        {
-            "name": "Thor",
-            "category": [
-                "Characters",
-                "Right Side"
-            ],
-            "progression": true
-        },
-        {
-            "name": "M.O.D.O.K.",
-            "category": [
-                "Characters",
-                "Right Side"
-            ],
-            "progression": true
-        },
-        {
-            "name": "Felicia",
-            "category": [
-                "Characters",
-                "Left Side"
-            ],
-            "progression": true
-        },
-        {
-            "name": "Spencer",
-            "category": [
-                "Characters",
-                "Left Side"
-            ],
-            "progression": true
-        },
-        {
-            "name": "Akuma",
-            "category": [
-                "Characters",
-                "Left Side"
-            ],
-            "progression": true
-        },
-        {
-            "name": "Viewtiful Joe",
-            "category": [
-                "Characters",
-                "Left Side"
-            ],
-            "progression": true
-        },
-        {
-            "name": "Spider-Man",
-            "category": [
-                "Characters",
-                "Right Side"
-            ],
-            "progression": true
-        },
-        {
-            "name": "Sentinel",
-            "category": [
-                "Characters",
-                "Right Side"
-            ],
-            "progression": true
-        },
-        {
-            "name": "Hulk",
-            "category": [
-                "Characters",
-                "Right Side"
-            ],
-            "progression": true
-        },
-        {
-            "name": "Super-Skrull",
-            "category": [
-                "Characters",
-                "Right Side"
-            ],
-            "progression": true
-        },
-        {
-            "name": "Hsien-Ko",
-            "category": [
-                "Characters",
-                "Left Side",
-                "Trash"
-            ],
-            "progression": true
-        },
-        {
-            "name": "Haggar",
-            "category": [
-                "Characters",
-                "Left Side"
-            ],
-            "progression": true
-        },
-        {
-            "name": "C. Viper",
-            "category": [
-                "Characters",
-                "Left Side"
-            ],
-            "progression": true
-        },
-        {
-            "name": "Amaterasu",
-            "category": [
-                "Characters",
-                "Left Side"
-            ],
-            "progression": true
-        },
-        {
-            "name": "Phoenix",
-            "category": [
-                "Characters",
-                "Right Side"
-            ],
-            "progression": true
-        },
-        {
-            "name": "Magneto",
-            "category": [
-                "Characters",
-                "Right Side"
-            ],
-            "progression": true
-        },
-        {
-            "name": "She-Hulk",
-            "category": [
-                "Characters",
-                "Right Side"
-            ],
-            "progression": true
-        },
-        {
-            "name": "Taskmaster",
-            "category": [
-                "Characters",
-                "Right Side"
-            ],
-            "progression": true
-        }    ]
-
+  "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.items.schema.json",
+  "data": [
+    {
+      "name": "LV-T45 Swivel Liquid Fuel Engine"
+    },
+    {
+      "name": "RT-10 Hammer Solid Fuel Booster"
+    },
+    {
+      "name": "FL-T100 Fuel Tank"
+    },
+    {
+      "name": "TD-12 Decoupler"
+    },
+    {
+      "name": "2HOT Thermometer",
+      "progression": true
+    },
+    {
+      "name": "Communotron 16"
+    },
+    {
+      "name": "Communotron 16-S"
+    },
+    {
+      "name": "Heat Shield 0625m"
+    },
+    {
+      "name": "Heat Shield 125m"
+    },
+    {
+      "name": "PresMat Barometer",
+      "progression": true
+    },
+    {
+      "name": "Radiator Panel small"
+    },
+    {
+      "name": "LT-05 Micro Landing Strut"
+    },
+    {
+      "name": "Mk12-R Radial-Mount Drogue Chute"
+    },
+    {
+      "name": "Mk2-R Radial-Mount Parachute"
+    },
+    {
+      "name": "Service Bay 125m"
+    },
+    {
+      "name": "Aerodynamic Nose Cone"
+    },
+    {
+      "name": "AV-T1 Winglet"
+    },
+    {
+      "name": "TT-38K Radial Decoupler"
+    },
+    {
+      "name": "LV-T30 Reliant Liquid Fuel Engine"
+    },
+    {
+      "name": "BACC Thumper Solid Fuel Booster"
+    },
+    {
+      "name": "FL-T200 Fuel Tank"
+    },
+    {
+      "name": "Swept Wings"
+    },
+    {
+      "name": "Tail Fin"
+    },
+    {
+      "name": "Tail Connector A"
+    },
+    {
+      "name": "Small Circular Intake"
+    },
+    {
+      "name": "Wing Connector Type B"
+    },
+    {
+      "name": "Wing Connector Type E"
+    },
+    {
+      "name": "Elevon 1"
+    },
+    {
+      "name": "Structural Wing Type C"
+    },
+    {
+      "name": "Mk1 Cockpit"
+    },
+    {
+      "name": "J-20 Juno Basic Jet Engine"
+    },
+    {
+      "name": "Mk0 Liquid Fuel Fuselage"
+    },
+    {
+      "name": "Mk1 Liquid Fuel Fuselage"
+    },
+    {
+      "name": "Navigation Light Mk1"
+    },
+    {
+      "name": "LY-01 Fixed Landing Gear"
+    },
+    {
+      "name": "LY-05 Steerable Landing Gear"
+    },
+    {
+      "name": "Probodobodyne Stayputnik"
+    },
+    {
+      "name": "Z-100 Rechargeable Battery Pack"
+    },
+    {
+      "name": "SC-9001 Science Jr",
+      "progression": true
+    },
+    {
+      "name": "Experiment Storage Unit"
+    },
+    {
+      "name": "Radiator Panel edge"
+    },
+    {
+      "name": "Radiator Panel large"
+    },
+    {
+      "name": "HG-5 High Gain Antenna"
+    },
+    {
+      "name": "AV-R8 Winglet"
+    },
+    {
+      "name": "Delta-Deluxe Winglet"
+    },
+    {
+      "name": "Small Inline Reaction Wheel"
+    },
+    {
+      "name": "KV-2 Pea Reentry Module"
+    },
+    {
+      "name": "LV-909 Terrier Liquid Fuel Engine"
+    },
+    {
+      "name": "Mk-55 Thud Liquid Fuel Engine"
+    },
+    {
+      "name": "FL-T400 Fuel Tank"
+    },
+    {
+      "name": "Starshot-32"
+    },
+    {
+      "name": "Starshot-8"
+    },
+    {
+      "name": "FL-A151S Fuel Tank Adapter"
+    },
+    {
+      "name": "FL-TX220 Fuel Tank"
+    },
+    {
+      "name": "TD-25 Decoupler"
+    },
+    {
+      "name": "Mk1 Crew Cabin"
+    },
+    {
+      "name": "EAS-4 Strut Connector"
+    },
+    {
+      "name": "Structural Fuselage"
+    },
+    {
+      "name": "TT18-A Launch Stability Enhancer"
+    },
+    {
+      "name": "Rockomax Brand Adapter"
+    },
+    {
+      "name": "RFP-1 Flag 125m"
+    },
+    {
+      "name": "TD-18 Decoupler"
+    },
+    {
+      "name": "EP-12 Engine Plate"
+    },
+    {
+      "name": "48-7S Spark Liquid Fuel Engine"
+    },
+    {
+      "name": "LV-1 Ant Liquid Fuel Engine"
+    },
+    {
+      "name": "FM1 Mite Solid Fuel Booster"
+    },
+    {
+      "name": "R-11 Baguette External Tank"
+    },
+    {
+      "name": "Oscar-B Fuel Tank"
+    },
+    {
+      "name": "Stratus-V Minified Monopropellant Tank"
+    },
+    {
+      "name": "SEQ-3 Cargo Storage Unit"
+    },
+    {
+      "name": "EVA Repair Kit"
+    },
+    {
+      "name": "SEQ-3C Conformal Storage Unit"
+    },
+    {
+      "name": "PPD-10 Hitchhiker Storage Container"
+    },
+    {
+      "name": "Pegasus I Mobility Enhancer"
+    },
+    {
+      "name": "Work Lamp Small"
+    },
+    {
+      "name": "Work Lamp Stand"
+    },
+    {
+      "name": "RoveMax Model S2"
+    },
+    {
+      "name": "Probodobodyne Experiment Control Station"
+    },
+    {
+      "name": "Advanced Inline Stabilizer"
+    },
+    {
+      "name": "Mk1 Lander Can"
+    },
+    {
+      "name": "Stratus-V Roundified Monopropellant Tank"
+    },
+    {
+      "name": "Place-Anywhere 7 Linear RCS Port"
+    },
+    {
+      "name": "RV-105 RCS Thruster Block"
+    },
+    {
+      "name": "RV-1X Variable Thruster Block"
+    },
+    {
+      "name": "Place Anywhere 1 Linear RCS Port"
+    },
+    {
+      "name": "KV-3 Pomegranate Reentry Module"
+    },
+    {
+      "name": "Mk2 Command Pod"
+    },
+    {
+      "name": "Heat Shield 25m"
+    },
+    {
+      "name": "LT-1 Landing Struts"
+    },
+    {
+      "name": "Launch Escape System"
+    },
+    {
+      "name": "Mk16-XL Parachute"
+    },
+    {
+      "name": "LY-10 Small Landing Gear"
+    },
+    {
+      "name": "Heat Shield 1875m"
+    },
+    {
+      "name": "XM-G50 Radial Air Intake"
+    },
+    {
+      "name": "Circular Intake"
+    },
+    {
+      "name": "NCS Adapter"
+    },
+    {
+      "name": "Small Nose Cone"
+    },
+    {
+      "name": "Tail Connector B"
+    },
+    {
+      "name": "Wing Connector Type A"
+    },
+    {
+      "name": "Wing Connector Type C"
+    },
+    {
+      "name": "Structural Wing Type B"
+    },
+    {
+      "name": "Swept Wing Type B"
+    },
+    {
+      "name": "Mk1 Inline Cockpit"
+    },
+    {
+      "name": "J-33 Wheesley Turbofan Engine"
+    },
+    {
+      "name": "Engine Nacelle"
+    },
+    {
+      "name": "S-062 Fan Shroud"
+    },
+    {
+      "name": "Tiny Nosecone"
+    },
+    {
+      "name": "Very Small Nosecone"
+    },
+    {
+      "name": "R-12 Ducted Fan Blade"
+    },
+    {
+      "name": "Helicopter Blade Type B"
+    },
+    {
+      "name": "Propeller Blade Type B"
+    },
+    {
+      "name": "R121 Turboshaft Engine"
+    },
+    {
+      "name": "Probodobodyne OKTO"
+    },
+    {
+      "name": "OX-STAT Photovoltaic Panels"
+    },
+    {
+      "name": "Z-200 Rechargeable Battery Bank"
+    },
+    {
+      "name": "Thermal Control System small"
+    },
+    {
+      "name": "Domelight Mk1"
+    },
+    {
+      "name": "Spotlight Mk1"
+    },
+    {
+      "name": "Illuminator Mk1"
+    },
+    {
+      "name": "Illuminator Mk2"
+    },
+    {
+      "name": "OX-Stat-PD Photovoltaic Panel"
+    },
+    {
+      "name": "RE-L10 Poodle Liquid Fuel Engine"
+    },
+    {
+      "name": "RE-I5 Skipper Liquid Fuel Engine"
+    },
+    {
+      "name": "S1 SRB-KD25k Kickback Solid Fuel Booster"
+    },
+    {
+      "name": "LV-TX87 Bobcat Liquid Fuel Engine"
+    },
+    {
+      "name": "THK Pollux Solid Fuel Booster"
+    },
+    {
+      "name": "FTX-2 External Fuel Duct"
+    },
+    {
+      "name": "FTE-1 Drain Valve"
+    },
+    {
+      "name": "Rockomax X200-16 Fuel Tank"
+    },
+    {
+      "name": "Rockomax X200-32 Fuel Tank"
+    },
+    {
+      "name": "Rockomax X200-8 Fuel Tank"
+    },
+    {
+      "name": "FL-T800 Fuel Tank"
+    },
+    {
+      "name": "FL-A150 Fuel Tank Adapter"
+    },
+    {
+      "name": "FL-A151L Fuel Tank Adapter"
+    },
+    {
+      "name": "FL-A215 Fuel Tank Adapter"
+    },
+    {
+      "name": "FL-TX440 Fuel Tank"
+    },
+    {
+      "name": "FL-TX900 Fuel Tank"
+    },
+    {
+      "name": "FL-C1000 Fuel Tank"
+    },
+    {
+      "name": "TS-12 Stack Separator"
+    },
+    {
+      "name": "Advanced Nose Cone - Type A"
+    },
+    {
+      "name": "Protective Rocket Nose Cone Mk7"
+    },
+    {
+      "name": "AE-FF1 Airstream Protective Shell 125m"
+    },
+    {
+      "name": "Hydraulic Detachment Manifold"
+    },
+    {
+      "name": "TT-70 Radial Decoupler"
+    },
+    {
+      "name": "Rockomax Brand Adapter 02"
+    },
+    {
+      "name": "TVR-1180C Mk1 Stack Tri-Coupler"
+    },
+    {
+      "name": "RFP-0 Flag 625m"
+    },
+    {
+      "name": "EP-18 Engine Plate"
+    },
+    {
+      "name": "TS-18 Stack Separator"
+    },
+    {
+      "name": "Size 15 Decoupler"
+    },
+    {
+      "name": "AE-FF15 Airstream Protective Shell 1875m"
+    },
+    {
+      "name": "SM-6A Service Module"
+    },
+    {
+      "name": "SM-18 Service Module"
+    },
+    {
+      "name": "T-12 Structural Tube"
+    },
+    {
+      "name": "T-18 Structural Tube"
+    },
+    {
+      "name": "Protective Rocket Nosecone Mk5A"
+    },
+    {
+      "name": "RFP-15 Flag 1875m"
+    },
+    {
+      "name": "G-00 Hinge"
+    },
+    {
+      "name": "G-01L Alligator Hinge"
+    },
+    {
+      "name": "3P6 Hydraulic Cylinder"
+    },
+    {
+      "name": "1P2 Hydraulic Cylinder"
+    },
+    {
+      "name": "Rotation Servo M-06"
+    },
+    {
+      "name": "TS-06 Stack Separator"
+    },
+    {
+      "name": "EVA Experiments Kit"
+    },
+    {
+      "name": "FL-A5 Adapter"
+    },
+    {
+      "name": "FL-A10 Adapter"
+    },
+    {
+      "name": "Clamp-O-Tron Docking Port Jr"
+    },
+    {
+      "name": "Go-ob ED Monitor"
+    },
+    {
+      "name": "Advanced Grabbing Unit"
+    },
+    {
+      "name": "Advanced Grabbing Unit Jr"
+    },
+    {
+      "name": "G-11 Hinge"
+    },
+    {
+      "name": "G-12L Alligator Hinge"
+    },
+    {
+      "name": "G-32W Hinge"
+    },
+    {
+      "name": "3PT Telescoping Hydraulic Cylinder"
+    },
+    {
+      "name": "1P4 Telescoping Hydraulic Cylinder"
+    },
+    {
+      "name": "Rotation Servo F-12"
+    },
+    {
+      "name": "Rotation Servo M-12"
+    },
+    {
+      "name": "Rotation Servo M-25"
+    },
+    {
+      "name": "PPD-12 Cupola Module"
+    },
+    {
+      "name": "Mk1-3 Command Pod"
+    },
+    {
+      "name": "Mk2 Lander Can"
+    },
+    {
+      "name": "Service Bay 25m"
+    },
+    {
+      "name": "Munar Excursion Module MEM"
+    },
+    {
+      "name": "RE-M3 Mainsail Liquid Fuel Engine"
+    },
+    {
+      "name": "LFB KR-1x2 Twin-Boar Liquid Fuel Engine"
+    },
+    {
+      "name": "S2-17 Thoroughbred Solid Fuel Booster"
+    },
+    {
+      "name": "LV-T91 Cheetah Liquid Fuel Engine"
+    },
+    {
+      "name": "RE-I2 Skiff Liquid Fuel Engine"
+    },
+    {
+      "name": "RK-7 Kodiak Liquid Fueled Engine"
+    },
+    {
+      "name": "TD-06 Decoupler"
+    },
+    {
+      "name": "Probodobodyne HECS"
+    },
+    {
+      "name": "The Not-Rockomax Micronode"
+    },
+    {
+      "name": "Cubic Octagonal Strut"
+    },
+    {
+      "name": "Octagonal Strut"
+    },
+    {
+      "name": "Communotron DTS-M1"
+    },
+    {
+      "name": "RA-2 Relay Antenna"
+    },
+    {
+      "name": "PD-3 Weather Analyzer"
+    },
+    {
+      "name": "SEQ-9 Container Module"
+    },
+    {
+      "name": "EVA Fuel Cylinders"
+    },
+    {
+      "name": "SEQ-24 Cargo Storage Unit"
+    },
+    {
+      "name": "Mobile Processing Lab MPL-LG-2"
+    },
+    {
+      "name": "Kelus Mobility Enhancer"
+    },
+    {
+      "name": "Kelus-LV Bay Mobility Enhancer"
+    },
+    {
+      "name": "CRSY Light Scanning Arm"
+    },
+    {
+      "name": "CH-J3 Fly-By-Wire Avionics Hub"
+    },
+    {
+      "name": "Advanced Reaction Wheel Module Large"
+    },
+    {
+      "name": "Stratus-V Cylindrified Monopropellant Tank"
+    },
+    {
+      "name": "Vernor Engine"
+    },
+    {
+      "name": "Heat Shield 375m"
+    },
+    {
+      "name": "LT-2 Landing Strut"
+    },
+    {
+      "name": "Mk25 Parachute"
+    },
+    {
+      "name": "LY-35 Medium Landing Gear"
+    },
+    {
+      "name": "EM-16 Light Duty Rotor"
+    },
+    {
+      "name": "EM-16S Light Duty Rotor"
+    },
+    {
+      "name": "Wing Strake"
+    },
+    {
+      "name": "Structural Wing Type A"
+    },
+    {
+      "name": "Mk2 Cockpit"
+    },
+    {
+      "name": "J-404 Panther Afterburning Turbofan"
+    },
+    {
+      "name": "Mk2 Bicoupler"
+    },
+    {
+      "name": "Mk2 to 125m Adapter"
+    },
+    {
+      "name": "Mk2 Rocket Fuel Fuselage Short"
+    },
+    {
+      "name": "Mk2 Liquid Fuel Fuselage Short"
+    },
+    {
+      "name": "Mk2 Cargo Bay CRG-04"
+    },
+    {
+      "name": "C7 Brand Adapter - 25m to 125m"
+    },
+    {
+      "name": "C7 Brand Adapter Slanted - 25m to 125m"
+    },
+    {
+      "name": "FL-R750 RCS Fuel Tank"
+    },
+    {
+      "name": "FL-R20 RCS Fuel Tank"
+    },
+    {
+      "name": "FL-R120 RCS Fuel Tank"
+    },
+    {
+      "name": "Rockomax Jumbo-64 Fuel Tank"
+    },
+    {
+      "name": "FL-R400 RCS Fuel Tank"
+    },
+    {
+      "name": "FL-TX1800 Fuel Tank"
+    },
+    {
+      "name": "SP-L 1x6 Photovoltaic Panels"
+    },
+    {
+      "name": "OX-4L 1x6 Photovoltaic Panels"
+    },
+    {
+      "name": "SP-W 3x2 Photovoltaic Panels"
+    },
+    {
+      "name": "OX-4W 3x2 Photovoltaic Panels"
+    },
+    {
+      "name": "Z-400 Rechargeable Battery"
+    },
+    {
+      "name": "OX-STAT-XL Photovoltaic Panels"
+    },
+    {
+      "name": "Thermal Control System medium"
+    },
+    {
+      "name": "Lightstrip Mk1"
+    },
+    {
+      "name": "KAL-1000 Controller"
+    },
+    {
+      "name": "TS-25 Stack Separator"
+    },
+    {
+      "name": "Advanced Nose Cone - Type B"
+    },
+    {
+      "name": "AE-FF2 Airstream Protective Shell 25m"
+    },
+    {
+      "name": "Stamp-O-Tron Ground Anchor"
+    },
+    {
+      "name": "Modular Girder Adapter"
+    },
+    {
+      "name": "Clamp-O-Tron Docking Port"
+    },
+    {
+      "name": "BZ-52 Radial Attachment Point"
+    },
+    {
+      "name": "TVR-200 Stack Bi-Coupler"
+    },
+    {
+      "name": "RFP-2 Flag 25m"
+    },
+    {
+      "name": "EP-25 Engine Plate"
+    },
+    {
+      "name": "T-25 Structural Tube"
+    },
+    {
+      "name": "GP-156 Grip Pad"
+    },
+    {
+      "name": "GPS-156 Grip Strip"
+    },
+    {
+      "name": "24-77 Twitch Liquid Fuel Engine"
+    },
+    {
+      "name": "LV-1R Spider Liquid Fuel Engine"
+    },
+    {
+      "name": "O-10 Puff MonoPropellant Fuel Engine"
+    },
+    {
+      "name": "Sepratron I"
+    },
+    {
+      "name": "F3S0 Shrimp Solid Fuel Booster"
+    },
+    {
+      "name": "R-4 Dumpling External Tank"
+    },
+    {
+      "name": "R-12 Doughnut External Tank"
+    },
+    {
+      "name": "RV-1 Cub Vernier Engine"
+    },
+    {
+      "name": "AIRBRAKES"
+    },
+    {
+      "name": "Standard Canard"
+    },
+    {
+      "name": "Wing Connector Type D"
+    },
+    {
+      "name": "Delta Wing"
+    },
+    {
+      "name": "Small Delta Wing"
+    },
+    {
+      "name": "Elevon 2"
+    },
+    {
+      "name": "Elevon 3"
+    },
+    {
+      "name": "Elevon 4"
+    },
+    {
+      "name": "Elevon 5"
+    },
+    {
+      "name": "Structural Wing Type D"
+    },
+    {
+      "name": "Swept Wing Type A"
+    },
+    {
+      "name": "Small Hardpoint"
+    },
+    {
+      "name": "S-12 Fan Shroud"
+    },
+    {
+      "name": "S-25 Fan Shroud"
+    },
+    {
+      "name": "R-25 Ducted Fan Blade"
+    },
+    {
+      "name": "Helicopter Blade Type S"
+    },
+    {
+      "name": "Propeller Blade Type S"
+    },
+    {
+      "name": "R-062 Ducted Fan Blade"
+    },
+    {
+      "name": "Helicopter Blade Type A"
+    },
+    {
+      "name": "Propeller Blade Type A"
+    },
+    {
+      "name": "R7000 Turboshaft Engine"
+    },
+    {
+      "name": "Heat Shield 10m"
+    },
+    {
+      "name": "LY-99 Extra Large Landing Gear"
+    },
+    {
+      "name": "LY-60 Large Landing Gear"
+    },
+    {
+      "name": "SENTINEL Infrared Telescope"
+    },
+    {
+      "name": "Surface Scanning Module"
+    },
+    {
+      "name": "M700 Survey Scanner"
+    },
+    {
+      "name": "Atmospheric Fluid Spectro-Variometer"
+    },
+    {
+      "name": "SPRT Medium Scanning Arm"
+    },
+    {
+      "name": "Probodobodyne QBE"
+    },
+    {
+      "name": "Probodobodyne OKTO2"
+    },
+    {
+      "name": "LV-N Nerv Atomic Rocket Motor"
+    },
+    {
+      "name": "Modular Girder Segment XL"
+    },
+    {
+      "name": "Clamp-O-Tron Shielded Docking Port"
+    },
+    {
+      "name": "TVR-2160C Mk2 Stack Quad-Coupler"
+    },
+    {
+      "name": "Inflatable Airlock"
+    },
+    {
+      "name": "EAS-1 External Command Seat"
+    },
+    {
+      "name": "Probodobodyne RoveMate"
+    },
+    {
+      "name": "RoveMax Model M1"
+    },
+    {
+      "name": "RoveMax M1-F Rover Wheel"
+    },
+    {
+      "name": "EM-32 Standard Rotor"
+    },
+    {
+      "name": "EM-32S Standard Rotor"
+    },
+    {
+      "name": "Adjustable Ramp Intake Radial"
+    },
+    {
+      "name": "Adjustable Ramp Intake"
+    },
+    {
+      "name": "Mk2 Inline Cockpit"
+    },
+    {
+      "name": "25m to Mk2 Adapter"
+    },
+    {
+      "name": "Mk2 to 125m Adapter Long"
+    },
+    {
+      "name": "Mk2 Rocket Fuel Fuselage"
+    },
+    {
+      "name": "Mk2 Liquid Fuel Fuselage"
+    },
+    {
+      "name": "Mk2 Monopropellant Tank"
+    },
+    {
+      "name": "Mk1 Diverterless Supersonic Intake"
+    },
+    {
+      "name": "Structural Pylon"
+    },
+    {
+      "name": "Mk2 Cargo Bay CRG-08"
+    },
+    {
+      "name": "MK2 Crew Cabin"
+    },
+    {
+      "name": "Mk2 Clamp-O-Tron"
+    },
+    {
+      "name": "SM-25 Service Module"
+    },
+    {
+      "name": "TD-37 Decoupler"
+    },
+    {
+      "name": "Kerbodyne S3-7200 Tank"
+    },
+    {
+      "name": "Kerbodyne S3-3600 Tank"
+    },
+    {
+      "name": "Kerbodyne ADTP-2-3"
+    },
+    {
+      "name": "TS-37 Stack Separator"
+    },
+    {
+      "name": "Protective Rocket Nose Cone Mk12A"
+    },
+    {
+      "name": "AE-FF3 Airstream Protective Shell 375m"
+    },
+    {
+      "name": "M-Beam 200 I-Beam"
+    },
+    {
+      "name": "M-Beam 200 I-Beam Pocket Edition"
+    },
+    {
+      "name": "M-Beam 650 I-Beam"
+    },
+    {
+      "name": "M-1x1 Structural Panel"
+    },
+    {
+      "name": "M-2x2 Structural Panel"
+    },
+    {
+      "name": "Inline Clamp-O-Tron"
+    },
+    {
+      "name": "RFP-F Flag Flat"
+    },
+    {
+      "name": "RFP-3 Flag 375m"
+    },
+    {
+      "name": "EP-37 Engine Plate"
+    },
+    {
+      "name": "SP-T06 Structural Panel"
+    },
+    {
+      "name": "SP-T12 Structural Panel"
+    },
+    {
+      "name": "SP-T18 Structural Panel"
+    },
+    {
+      "name": "SP-T25 Structural Panel"
+    },
+    {
+      "name": "SP-S06 Structural Panel"
+    },
+    {
+      "name": "SP-S12 Structural Panel"
+    },
+    {
+      "name": "SP-S18 Structural Panel"
+    },
+    {
+      "name": "SP-S25 Structural Panel"
+    },
+    {
+      "name": "SP-R06 Structural Panel"
+    },
+    {
+      "name": "SP-R12 Structural Panel"
+    },
+    {
+      "name": "SP-R18 Structural Panel"
+    },
+    {
+      "name": "SP-R25 Structural Panel"
+    },
+    {
+      "name": "T-37 Structural Tube"
+    },
+    {
+      "name": "Communotron HG-55"
+    },
+    {
+      "name": "Magnetometer Boom"
+    },
+    {
+      "name": "Double-C Seismic Accelerometer"
+    },
+    {
+      "name": "RA-15 Relay Antenna"
+    },
+    {
+      "name": "Communotron Ground HG-48"
+    },
+    {
+      "name": "Grand Slam Passive Seismometer"
+    },
+    {
+      "name": "OX-10C Photovoltaic Panels"
+    },
+    {
+      "name": "SP-10C Photovoltaic Panels"
+    },
+    {
+      "name": "OX-10L 1x5 Photovoltaic Panels"
+    },
+    {
+      "name": "SP-10L 1x5 Photovoltaic Panels"
+    },
+    {
+      "name": "Gigantor XL Solar Array"
+    },
+    {
+      "name": "Z-1k Rechargeable Battery Bank"
+    },
+    {
+      "name": "Fuel Cell"
+    },
+    {
+      "name": "Thermal Control System large"
+    },
+    {
+      "name": "FAT-455 Aeroplane Control Surface"
+    },
+    {
+      "name": "FAT-455 Aeroplane Main Wing"
+    },
+    {
+      "name": "FAT-455 Aeroplane Tail Fin"
+    },
+    {
+      "name": "Mk3 Cockpit"
+    },
+    {
+      "name": "J-90 Goliath Turbofan Engine"
+    },
+    {
+      "name": "Mk3 to 25m Adapter"
+    },
+    {
+      "name": "Mk3 to 25m Adapter Slanted"
+    },
+    {
+      "name": "Mk3 Passenger Module"
+    },
+    {
+      "name": "Mk3 Liquid Fuel Fuselage Short"
+    },
+    {
+      "name": "Mk3 Liquid Fuel Fuselage"
+    },
+    {
+      "name": "Mk3 Cargo Bay CRG-50"
+    },
+    {
+      "name": "Mk3 Cargo Ramp"
+    },
+    {
+      "name": "Mk3 Cargo Bay CRG-25"
+    },
+    {
+      "name": "IX-6315 Dawn Electric Propulsion System"
+    },
+    {
+      "name": "PB-X150 Xenon Container"
+    },
+    {
+      "name": "PB-X750 Xenon Container"
+    },
+    {
+      "name": "PB-X50R Xenon Container"
+    },
+    {
+      "name": "Advanced Canard"
+    },
+    {
+      "name": "Shock Cone Intake"
+    },
+    {
+      "name": "J-X4 Whiplash Turbo Ramjet Engine"
+    },
+    {
+      "name": "T-1 Toroidal Aerospike Dart Liquid Fuel Engine"
+    },
+    {
+      "name": "Engine Pre-cooler"
+    },
+    {
+      "name": "RC-001S Remote Guidance Unit"
+    },
+    {
+      "name": "Probodobodyne HECS2"
+    },
+    {
+      "name": "TVR-200L Stack Bi-Adapter"
+    },
+    {
+      "name": "TVR-400L Stack Quad-Adapter"
+    },
+    {
+      "name": "TVR-300L Stack Tri-Adapter"
+    },
+    {
+      "name": "Rockomax HubMax Multi-Point Connector"
+    },
+    {
+      "name": "Clamp-O-Tron Docking Port Sr"
+    },
+    {
+      "name": "EP-50 Engine Plate"
+    },
+    {
+      "name": "AE-FF5 Airstream Protective Shell 5m"
+    },
+    {
+      "name": "T-50 Structural Tube"
+    },
+    {
+      "name": "Protective Rocket Nose Cone Mk16A"
+    },
+    {
+      "name": "RFP-4 Flag 5m"
+    },
+    {
+      "name": "S3 KS-25 Vector Liquid Fuel Engine"
+    },
+    {
+      "name": "Kerbodyne KR-2L Rhino Liquid Fuel Engine"
+    },
+    {
+      "name": "S3 KS-25x4 Mammoth Liquid Fuel Engine"
+    },
+    {
+      "name": "S2-33 Clydesdale Solid Fuel Booster"
+    },
+    {
+      "name": "Kerbodyne KE-1 Mastodon Liquid Fuel Engine"
+    },
+    {
+      "name": "RE-J10 Wolfhound Liquid Fuel Engine"
+    },
+    {
+      "name": "Convert-O-Tron 250"
+    },
+    {
+      "name": "Drill-O-Matic Junior Mining Excavator"
+    },
+    {
+      "name": "Convert-O-Tron 125"
+    },
+    {
+      "name": "Drill-O-Matic Mining Excavator"
+    },
+    {
+      "name": "Radial Holding Tank"
+    },
+    {
+      "name": "Small Holding Tank"
+    },
+    {
+      "name": "GRAVMAX Negative Gravioli Detector"
+    },
+    {
+      "name": "Ionographer PD-22"
+    },
+    {
+      "name": "OP-E Large Scanning Arm"
+    },
+    {
+      "name": "TR-2L Ruggedized Vehicular Wheel"
+    },
+    {
+      "name": "RoveMax Model XL3"
+    },
+    {
+      "name": "EM-64 Heavy Rotor"
+    },
+    {
+      "name": "EM-64S Heavy Rotor"
+    },
+    {
+      "name": "GP-036 Grip Pad"
+    },
+    {
+      "name": "GP-004 Grip Pad"
+    },
+    {
+      "name": "GPS-025 Grip Strip"
+    },
+    {
+      "name": "Z-4K Rechargeable Battery Bank"
+    },
+    {
+      "name": "Fuel Cell Array"
+    },
+    {
+      "name": "Kerbodyne S3-14400 Tank"
+    },
+    {
+      "name": "TD-50 Decoupler"
+    },
+    {
+      "name": "TS-50 Stack Separator"
+    },
+    {
+      "name": "Kerbodyne S3-S4 Adapter Tank"
+    },
+    {
+      "name": "Kerbodyne Engine Cluster Adapter Tank"
+    },
+    {
+      "name": "Kerbodyne S4-64 Fuel Tank"
+    },
+    {
+      "name": "Kerbodyne S4-128 Fuel Tank"
+    },
+    {
+      "name": "Kerbodyne S4-256 Fuel Tank"
+    },
+    {
+      "name": "Kerbodyne S4-512 Fuel Tank"
+    },
+    {
+      "name": "Big-S Delta Wing"
+    },
+    {
+      "name": "Big-S Elevon 1"
+    },
+    {
+      "name": "Big-S Elevon 2"
+    },
+    {
+      "name": "Big-S Spaceplane Tail Fin"
+    },
+    {
+      "name": "Big-S Wing Strake"
+    },
+    {
+      "name": "Mk3 to Mk2 Adapter"
+    },
+    {
+      "name": "Mk3 Engine Mount"
+    },
+    {
+      "name": "Mk3 to 375m Adapter"
+    },
+    {
+      "name": "Mk3 Rocket Fuel Fuselage Long"
+    },
+    {
+      "name": "Mk3 Rocket Fuel Fuselage Short"
+    },
+    {
+      "name": "Mk3 Rocket Fuel Fuselage"
+    },
+    {
+      "name": "Mk3 Liquid Fuel Fuselage Long"
+    },
+    {
+      "name": "Mk3 Monopropellant Tank"
+    },
+    {
+      "name": "Mk3 Cargo Bay CRG-100"
+    },
+    {
+      "name": "MK2 Drone Core"
+    },
+    {
+      "name": "Communotron 88-88"
+    },
+    {
+      "name": "RA-100 Relay Antenna"
+    },
+    {
+      "name": "CR-7 RAPIER Engine"
+    },
+    {
+      "name": "MPO Probe"
+    },
+    {
+      "name": "MTM Stage"
+    },
+    {
+      "name": "RC-L01 Remote Guidance Unit"
+    },
+    {
+      "name": "Large Holding Tank"
+    },
+    {
+      "name": "M4435 Narrow-Band Scanner"
+    },
+    {
+      "name": "PB-NUK Radioisotope Thermoelectric Generator"
+    },
+    {
+      "name": "Mini-NUK-PD Radioisotope Thermoelectric Generator"
+    }
+  ]
 }

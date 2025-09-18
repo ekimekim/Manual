@@ -1,0 +1,6 @@
+#!/bin/bash
+
+rm -rf manual_ksp manual_ksp.zip
+cp -r src manual_ksp
+zip -r manual_ksp.zip manual_ksp
+mv manual_ksp.zip manual_ksp.apworld

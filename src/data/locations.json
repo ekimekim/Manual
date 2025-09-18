@@ -1,332 +1,1365 @@
 {
-	"$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.locations.schema.json",
-    "data": [
-        {
-            "name": "Beat the Game - Ryu",
-            "category": ["Starter Team", "Left Side"],
-            "region": "ExampleRegion"
-        },
-        {
-            "name": "Beat the Game - Chun-Li",
-            "category": ["Starter Team", "Left Side"],
-            "requires": "|Chun-Li| or {YamlCompare(Example_Choice == 1)}"
-        },
-        {
-            "name": "Beat the Game - Akuma",
-            "category": ["Starter Team", "Left Side"],
-            "requires": "|Akuma| or {YamlCompare(Example_Toggle != True)}"
-        },
-
-        {
-            "name": "Beat the Game - Jill",
-            "category": ["Unlocked Teams", "Left Side"],
-            "requires": "|Jill| and {ItemValue(star:5)}"
-        },
-        {
-            "name": "Beat the Game - Shuma-Gorath",
-            "category": ["Unlocked Teams", "Right Side"],
-            "requires": "|Shuma-Gorath|",
-            "hint_entrance": "Unlock Shuma-Gorath"
-        },
-        {
-            "name": "Beat the Game - Nemesis T-Type",
-            "category": ["Unlocked Teams", "Left Side"],
-            "requires": "|Nemesis T-Type|"
-        },
-        {
-            "name": "Beat the Game - Firebrand",
-            "category": ["Unlocked Teams", "Left Side"],
-            "requires": "|Firebrand|"
-        },
-        {
-            "name": "Beat the Game - Strider Hiryu",
-            "category": ["Unlocked Teams", "Left Side"],
-            "requires": "|Strider Hiryu|"
-        },
-        {
-            "name": "Beat the Game - Phoenix Wright",
-            "category": ["Unlocked Teams", "Left Side"],
-            "requires": "|Phoenix Wright|"
-        },
-        {
-            "name": "Beat the Game - Nova",
-            "category": ["Unlocked Teams", "Right Side"],
-            "requires": "|Nova|"
-        },
-        {
-            "name": "Beat the Game - Ghost Rider",
-            "category": ["Unlocked Teams", "Right Side"],
-            "requires": "|Ghost Rider|"
-        },
-        {
-            "name": "Beat the Game - Hawkeye",
-            "category": ["Unlocked Teams", "Right Side"],
-            "requires": "|Hawkeye|"
-        },
-        {
-            "name": "Beat the Game - Doctor Strange",
-            "category": ["Unlocked Teams", "Right Side"],
-            "requires": "|Doctor Strange|"
-        },
-        {
-            "name": "Beat the Game - Chris",
-            "category": ["Unlocked Teams", "Left Side"],
-            "requires": "|Chris|"
-        },
-        {
-            "name": "Beat the Game - Arthur",
-            "category": ["Unlocked Teams", "Left Side"],
-            "requires": "|Arthur|"
-        },
-        {
-            "name": "Beat the Game - Frank West",
-            "category": ["Unlocked Teams", "Left Side"],
-            "requires": "|Frank West|"
-        },
-        {
-            "name": "Beat the Game - Vergil",
-            "category": ["Unlocked Teams", "Left Side"],
-            "requires": "|Vergil|"
-        },
-        {
-            "name": "Beat the Game - Iron Fist",
-            "category": ["Unlocked Teams", "Right Side"],
-            "requires": "|Iron Fist|"
-        },
-        {
-            "name": "Beat the Game - Rocket Raccoon",
-            "category": ["Unlocked Teams", "Right Side"],
-            "requires": "|Rocket Raccoon|"
-        },
-        {
-            "name": "Beat the Game - Captain America",
-            "category": ["Unlocked Teams", "Right Side"],
-            "requires": "|Captain America|"
-        },
-        {
-            "name": "Beat the Game - Dormammu",
-            "category": ["Unlocked Teams", "Right Side"],
-            "requires": "|Dormammu|"
-        },
-        {
-            "name": "Beat the Game - Wesker",
-            "category": ["Unlocked Teams", "Left Side"],
-            "requires": "|Wesker|"
-        },
-        {
-            "name": "Beat the Game - Zero",
-            "category": ["Unlocked Teams", "Left Side"],
-            "requires": "|Zero|"
-        },
-        {
-            "name": "Beat the Game - Dante",
-            "category": ["Unlocked Teams", "Left Side"],
-            "requires": "|Dante|"
-        },
-        {
-            "name": "Beat the Game - Deadpool",
-            "category": ["Unlocked Teams", "Right Side"],
-            "requires": "|Deadpool| or {YamlEnabled(free_deadpool)}"
-        },
-        {
-            "name": "Beat the Game - Wolverine",
-            "category": ["Unlocked Teams", "Right Side"],
-            "requires": "|Wolverine|"
-        },
-        {
-            "name": "Beat the Game - Iron Man",
-            "category": ["Unlocked Teams", "Right Side"],
-            "requires": "|Iron Man|"
-        },
-        {
-            "name": "Beat the Game - Doctor Doom",
-            "category": ["Unlocked Teams", "Right Side"],
-            "requires": "|Doctor Doom|"
-        },
-        {
-            "name": "Beat the Game - Morrigan",
-            "category": ["Unlocked Teams", "Left Side"],
-            "requires": "|Morrigan|"
-        },
-        {
-            "name": "Beat the Game - Tron",
-            "category": ["Unlocked Teams", "Left Side"],
-            "requires": "|Tron|"
-        },
-        {
-            "name": "Beat the Game - Trish",
-            "category": ["Unlocked Teams", "Left Side"],
-            "requires": "|Trish|"
-        },
-        {
-            "name": "Beat the Game - X-23",
-            "category": ["Unlocked Teams", "Right Side"],
-            "requires": "|X-23|"
-        },
-        {
-            "name": "Beat the Game - Storm",
-            "category": ["Unlocked Teams", "Right Side"],
-            "requires": "|Storm|"
-        },
-        {
-            "name": "Beat the Game - Thor",
-            "category": ["Unlocked Teams", "Right Side"],
-            "requires": "|Thor|"
-        },
-        {
-            "name": "Beat the Game - M.O.D.O.K.",
-            "category": ["Unlocked Teams", "Right Side"],
-            "requires": "|M.O.D.O.K.|"
-        },
-        {
-            "name": "Beat the Game - Felicia",
-            "category": ["Unlocked Teams", "Left Side"],
-            "requires": "|Felicia|"
-        },
-        {
-            "name": "Beat the Game - Spencer",
-            "category": ["Unlocked Teams", "Left Side"],
-            "requires": "|Spencer|"
-        },
-        {
-            "name": "Beat the Game - Viewtiful Joe",
-            "category": ["Unlocked Teams", "Left Side"],
-            "requires": "|Viewtiful Joe|"
-        },
-        {
-            "name": "Beat the Game - Spider-Man",
-            "category": ["Unlocked Teams", "Right Side"],
-            "requires": "|Spider-Man|",
-            "prehint": true
-        },
-        {
-            "name": "Beat the Game - Sentinel",
-            "category": ["Unlocked Teams", "Right Side"],
-            "requires": "|Sentinel|"
-        },
-        {
-            "name": "Beat the Game - Hulk",
-            "category": ["Unlocked Teams", "Right Side"],
-            "requires": "|Hulk|"
-        },
-        {
-            "name": "Beat the Game - Super-Skrull",
-            "category": ["Unlocked Teams", "Right Side"],
-            "requires": "|Super-Skrull|"
-        },
-        {
-            "name": "Beat the Game - Hsien-Ko",
-            "category": ["Unlocked Teams", "Left Side"],
-            "requires": "|Hsien-Ko|"
-        },
-        {
-            "name": "Beat the Game - Haggar",
-            "category": ["Unlocked Teams", "Left Side"],
-            "requires": "|Haggar|"
-        },
-        {
-            "name": "Beat the Game - C. Viper",
-            "category": ["Unlocked Teams", "Left Side"],
-            "requires": "|C. Viper|"
-        },
-        {
-            "name": "Beat the Game - Amaterasu",
-            "category": ["Unlocked Teams", "Left Side"],
-            "requires": "|Amaterasu|"
-        },
-        {
-            "name": "Beat the Game - Phoenix",
-            "category": ["Unlocked Teams", "Right Side"],
-            "requires": "|Phoenix|"
-        },
-        {
-            "name": "Beat the Game - Magneto",
-            "category": ["Unlocked Teams", "Right Side"],
-            "requires": "|Magneto|"
-        },
-        {
-            "name": "Beat the Game - She-Hulk",
-            "category": ["Unlocked Teams", "Right Side"],
-            "requires": "|She-Hulk|"
-        },
-        {
-            "name": "Beat the Game - Taskmaster",
-            "category": ["Unlocked Teams", "Right Side"],
-            "requires": "|Taskmaster|"
-        },
-
-        {
-            "name": "We Saved the World!",
-            "victory": true,
-            "category": ["All Characters Complete!"],
-            "requires": [
-                "Jill",
-                "Shuma-Gorath",
-                "Nemesis T-Type",
-                "Firebrand",
-                "Strider Hiryu",
-                "Phoenix Wright",
-                "Nova",
-                "Ghost Rider",
-                "Hawkeye",
-                "Doctor Strange",
-                "Chris",
-                "Arthur",
-                "Frank West",
-                "Vergil",
-                "Iron Fist",
-                "Rocket Raccoon",
-                "Captain America",
-                "Dormammu",
-                "Wesker",
-                "Zero",
-                "Dante",
-                "Deadpool",
-                "Wolverine",
-                "Iron Man",
-                "Doctor Doom",
-                "Morrigan",
-                "Tron",
-                "Trish",
-                "X-23",
-                "Storm",
-                "Thor",
-                "M.O.D.O.K.",
-                "Felicia",
-                "Spencer",
-                "Viewtiful Joe",
-                "Spider-Man",
-                "Sentinel",
-                "Hulk",
-                "Super-Skrull",
-                "Hsien-Ko",
-                "Haggar",
-                "C. Viper",
-                "Amaterasu",
-                "Phoenix",
-                "Magneto",
-                "She-Hulk",
-                "Taskmaster"
-            ]
-        },
-        {
-            "name": "Marvel%",
-            "victory": true,
-            "category": ["All Characters Complete!"],
-            "requires": "|@Right Side:all|"
-        },
-        {
-            "name": "Capcom%",
-            "victory": true,
-            "category": ["All Characters Complete!"],
-            "requires": "|@Left Side:all|"
-        },
-        {
-            "name": "Stars%",
-            "victory": true,
-            "category": ["All Characters Complete!"],
-            "requires": "{ItemValue(star:10)} and {ItemValue(coins:10)}"
-        }
-    ]
+  "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.locations.schema.json",
+  "data": [
+    {
+      "name": "Escape the atmosphere"
+    },
+    {
+      "name": "Rendezvous two vessels"
+    },
+    {
+      "name": "Dock two vessels"
+    },
+    {
+      "name": "Fly by Moho"
+    },
+    {
+      "name": "Fly by Eve"
+    },
+    {
+      "name": "Fly by Gilly"
+    },
+    {
+      "name": "Fly by Mun"
+    },
+    {
+      "name": "Fly by Minmus"
+    },
+    {
+      "name": "Fly by Duna"
+    },
+    {
+      "name": "Fly by Ike"
+    },
+    {
+      "name": "Fly by Dres"
+    },
+    {
+      "name": "Fly by Laythe"
+    },
+    {
+      "name": "Fly by Vall"
+    },
+    {
+      "name": "Fly by Tylo"
+    },
+    {
+      "name": "Fly by Bop"
+    },
+    {
+      "name": "Fly by Pol"
+    },
+    {
+      "name": "Fly by Eeloo"
+    },
+    {
+      "name": "Fly by Jool"
+    },
+    {
+      "name": "Gather scientific data from Moho"
+    },
+    {
+      "name": "Gather scientific data from Eve"
+    },
+    {
+      "name": "Gather scientific data from Gilly"
+    },
+    {
+      "name": "Gather scientific data from Mun"
+    },
+    {
+      "name": "Gather scientific data from Minmus"
+    },
+    {
+      "name": "Gather scientific data from Duna"
+    },
+    {
+      "name": "Gather scientific data from Ike"
+    },
+    {
+      "name": "Gather scientific data from Dres"
+    },
+    {
+      "name": "Gather scientific data from Laythe"
+    },
+    {
+      "name": "Gather scientific data from Vall"
+    },
+    {
+      "name": "Gather scientific data from Tylo"
+    },
+    {
+      "name": "Gather scientific data from Bop"
+    },
+    {
+      "name": "Gather scientific data from Pol"
+    },
+    {
+      "name": "Gather scientific data from Eeloo"
+    },
+    {
+      "name": "Gather scientific data from Jool"
+    },
+    {
+      "name": "Gather scientific data from Kerbol"
+    },
+    {
+      "name": "Gather scientific data from Kerbin"
+    },
+    {
+      "name": "Return from flying by Moho"
+    },
+    {
+      "name": "Return from flying by Eve"
+    },
+    {
+      "name": "Return from flying by Gilly"
+    },
+    {
+      "name": "Return from flying by Mun"
+    },
+    {
+      "name": "Return from flying by Minmus"
+    },
+    {
+      "name": "Return from flying by Duna"
+    },
+    {
+      "name": "Return from flying by Ike"
+    },
+    {
+      "name": "Return from flying by Dres"
+    },
+    {
+      "name": "Return from flying by Laythe"
+    },
+    {
+      "name": "Return from flying by Vall"
+    },
+    {
+      "name": "Return from flying by Tylo"
+    },
+    {
+      "name": "Return from flying by Bop"
+    },
+    {
+      "name": "Return from flying by Pol"
+    },
+    {
+      "name": "Return from flying by Eeloo"
+    },
+    {
+      "name": "Return from flying by Jool"
+    },
+    {
+      "name": "Enter Moho orbit"
+    },
+    {
+      "name": "Enter Eve orbit"
+    },
+    {
+      "name": "Enter Gilly orbit"
+    },
+    {
+      "name": "Enter Mun orbit"
+    },
+    {
+      "name": "Enter Minmus orbit"
+    },
+    {
+      "name": "Enter Duna orbit"
+    },
+    {
+      "name": "Enter Ike orbit"
+    },
+    {
+      "name": "Enter Dres orbit"
+    },
+    {
+      "name": "Enter Laythe orbit"
+    },
+    {
+      "name": "Enter Vall orbit"
+    },
+    {
+      "name": "Enter Tylo orbit"
+    },
+    {
+      "name": "Enter Bop orbit"
+    },
+    {
+      "name": "Enter Pol orbit"
+    },
+    {
+      "name": "Enter Eeloo orbit"
+    },
+    {
+      "name": "Enter Jool orbit"
+    },
+    {
+      "name": "Enter Kerbol orbit"
+    },
+    {
+      "name": "Enter Kerbin orbit"
+    },
+    {
+      "name": "EVA while in Moho orbit"
+    },
+    {
+      "name": "EVA while in Eve orbit"
+    },
+    {
+      "name": "EVA while in Gilly orbit"
+    },
+    {
+      "name": "EVA while in Mun orbit"
+    },
+    {
+      "name": "EVA while in Minmus orbit"
+    },
+    {
+      "name": "EVA while in Duna orbit"
+    },
+    {
+      "name": "EVA while in Ike orbit"
+    },
+    {
+      "name": "EVA while in Dres orbit"
+    },
+    {
+      "name": "EVA while in Laythe orbit"
+    },
+    {
+      "name": "EVA while in Vall orbit"
+    },
+    {
+      "name": "EVA while in Tylo orbit"
+    },
+    {
+      "name": "EVA while in Bop orbit"
+    },
+    {
+      "name": "EVA while in Pol orbit"
+    },
+    {
+      "name": "EVA while in Eeloo orbit"
+    },
+    {
+      "name": "EVA while in Jool orbit"
+    },
+    {
+      "name": "EVA while in Kerbol orbit"
+    },
+    {
+      "name": "EVA while in Kerbin orbit"
+    },
+    {
+      "name": "Return from Moho orbit"
+    },
+    {
+      "name": "Return from Eve orbit"
+    },
+    {
+      "name": "Return from Gilly orbit"
+    },
+    {
+      "name": "Return from Mun orbit"
+    },
+    {
+      "name": "Return from Minmus orbit"
+    },
+    {
+      "name": "Return from Duna orbit"
+    },
+    {
+      "name": "Return from Ike orbit"
+    },
+    {
+      "name": "Return from Dres orbit"
+    },
+    {
+      "name": "Return from Laythe orbit"
+    },
+    {
+      "name": "Return from Vall orbit"
+    },
+    {
+      "name": "Return from Tylo orbit"
+    },
+    {
+      "name": "Return from Bop orbit"
+    },
+    {
+      "name": "Return from Pol orbit"
+    },
+    {
+      "name": "Return from Eeloo orbit"
+    },
+    {
+      "name": "Return from Jool orbit"
+    },
+    {
+      "name": "Return from Kerbol orbit"
+    },
+    {
+      "name": "Return from Kerbin orbit"
+    },
+    {
+      "name": "Land on Moho"
+    },
+    {
+      "name": "Land on Eve"
+    },
+    {
+      "name": "Land on Gilly"
+    },
+    {
+      "name": "Land on Mun"
+    },
+    {
+      "name": "Land on Minmus"
+    },
+    {
+      "name": "Land on Duna"
+    },
+    {
+      "name": "Land on Ike"
+    },
+    {
+      "name": "Land on Dres"
+    },
+    {
+      "name": "Land on Laythe"
+    },
+    {
+      "name": "Land on Vall"
+    },
+    {
+      "name": "Land on Tylo"
+    },
+    {
+      "name": "Land on Bop"
+    },
+    {
+      "name": "Land on Pol"
+    },
+    {
+      "name": "Land on Eeloo"
+    },
+    {
+      "name": "Plant a flag on Moho"
+    },
+    {
+      "name": "Plant a flag on Eve"
+    },
+    {
+      "name": "Plant a flag on Gilly"
+    },
+    {
+      "name": "Plant a flag on Mun"
+    },
+    {
+      "name": "Plant a flag on Minmus"
+    },
+    {
+      "name": "Plant a flag on Duna"
+    },
+    {
+      "name": "Plant a flag on Ike"
+    },
+    {
+      "name": "Plant a flag on Dres"
+    },
+    {
+      "name": "Plant a flag on Laythe"
+    },
+    {
+      "name": "Plant a flag on Vall"
+    },
+    {
+      "name": "Plant a flag on Tylo"
+    },
+    {
+      "name": "Plant a flag on Bop"
+    },
+    {
+      "name": "Plant a flag on Pol"
+    },
+    {
+      "name": "Plant a flag on Eeloo"
+    },
+    {
+      "name": "Plant a flag on Kerbin"
+    },
+    {
+      "name": "Return from landing on Moho"
+    },
+    {
+      "name": "Return from landing on Eve"
+    },
+    {
+      "name": "Return from landing on Gilly"
+    },
+    {
+      "name": "Return from landing on Mun"
+    },
+    {
+      "name": "Return from landing on Minmus"
+    },
+    {
+      "name": "Return from landing on Duna"
+    },
+    {
+      "name": "Return from landing on Ike"
+    },
+    {
+      "name": "Return from landing on Dres"
+    },
+    {
+      "name": "Return from landing on Laythe"
+    },
+    {
+      "name": "Return from landing on Vall"
+    },
+    {
+      "name": "Return from landing on Tylo"
+    },
+    {
+      "name": "Return from landing on Bop"
+    },
+    {
+      "name": "Return from landing on Pol"
+    },
+    {
+      "name": "Return from landing on Eeloo"
+    },
+    {
+      "name": "Rendezvous with an asteroid"
+    },
+    {
+      "name": "EVA while near an asteroid"
+    },
+    {
+      "name": "Grab onto an asteroid"
+    },
+    {
+      "name": "Gather ore from an asteroid"
+    },
+    {
+      "name": "Drag a class-A asteroid or larger into orbit around Kerbin"
+    },
+    {
+      "name": "Drag a class-B asteroid or larger into orbit around Kerbin"
+    },
+    {
+      "name": "Drag a class-C asteroid or larger into orbit around Kerbin"
+    },
+    {
+      "name": "Drag a class-D asteroid or larger into orbit around Kerbin"
+    },
+    {
+      "name": "Drag a class-E asteroid or larger into orbit around Kerbin"
+    },
+    {
+      "name": "Gather 50 science"
+    },
+    {
+      "name": "Gather 100 science"
+    },
+    {
+      "name": "Gather 150 science"
+    },
+    {
+      "name": "Gather 200 science"
+    },
+    {
+      "name": "Gather 250 science"
+    },
+    {
+      "name": "Gather 300 science"
+    },
+    {
+      "name": "Gather 350 science"
+    },
+    {
+      "name": "Gather 400 science"
+    },
+    {
+      "name": "Gather 450 science"
+    },
+    {
+      "name": "Gather 500 science"
+    },
+    {
+      "name": "Gather 550 science"
+    },
+    {
+      "name": "Gather 600 science"
+    },
+    {
+      "name": "Gather 650 science"
+    },
+    {
+      "name": "Gather 700 science"
+    },
+    {
+      "name": "Gather 750 science"
+    },
+    {
+      "name": "Gather 800 science"
+    },
+    {
+      "name": "Gather 850 science"
+    },
+    {
+      "name": "Gather 900 science"
+    },
+    {
+      "name": "Gather 950 science"
+    },
+    {
+      "name": "Gather 1000 science"
+    },
+    {
+      "name": "Gather 1050 science"
+    },
+    {
+      "name": "Gather 1100 science"
+    },
+    {
+      "name": "Gather 1150 science"
+    },
+    {
+      "name": "Gather 1200 science"
+    },
+    {
+      "name": "Gather 1250 science"
+    },
+    {
+      "name": "Gather 1300 science"
+    },
+    {
+      "name": "Gather 1350 science"
+    },
+    {
+      "name": "Gather 1400 science"
+    },
+    {
+      "name": "Gather 1450 science"
+    },
+    {
+      "name": "Gather 1500 science"
+    },
+    {
+      "name": "Gather 1550 science"
+    },
+    {
+      "name": "Gather 1600 science"
+    },
+    {
+      "name": "Gather 1650 science"
+    },
+    {
+      "name": "Gather 1700 science"
+    },
+    {
+      "name": "Gather 1750 science"
+    },
+    {
+      "name": "Gather 1800 science"
+    },
+    {
+      "name": "Gather 1850 science"
+    },
+    {
+      "name": "Gather 1900 science"
+    },
+    {
+      "name": "Gather 1950 science"
+    },
+    {
+      "name": "Gather 2000 science"
+    },
+    {
+      "name": "Gather 2050 science"
+    },
+    {
+      "name": "Gather 2100 science"
+    },
+    {
+      "name": "Gather 2150 science"
+    },
+    {
+      "name": "Gather 2200 science"
+    },
+    {
+      "name": "Gather 2250 science"
+    },
+    {
+      "name": "Gather 2300 science"
+    },
+    {
+      "name": "Gather 2350 science"
+    },
+    {
+      "name": "Gather 2400 science"
+    },
+    {
+      "name": "Gather 2450 science"
+    },
+    {
+      "name": "Gather 2500 science"
+    },
+    {
+      "name": "Gather 2550 science"
+    },
+    {
+      "name": "Gather 2600 science"
+    },
+    {
+      "name": "Gather 2650 science"
+    },
+    {
+      "name": "Gather 2700 science"
+    },
+    {
+      "name": "Gather 2750 science"
+    },
+    {
+      "name": "Gather 2800 science"
+    },
+    {
+      "name": "Gather 2850 science"
+    },
+    {
+      "name": "Gather 2900 science"
+    },
+    {
+      "name": "Gather 2950 science"
+    },
+    {
+      "name": "Gather 3000 science"
+    },
+    {
+      "name": "Gather 3050 science"
+    },
+    {
+      "name": "Gather 3100 science"
+    },
+    {
+      "name": "Gather 3150 science"
+    },
+    {
+      "name": "Gather 3200 science"
+    },
+    {
+      "name": "Gather 3250 science"
+    },
+    {
+      "name": "Gather 3300 science"
+    },
+    {
+      "name": "Gather 3350 science"
+    },
+    {
+      "name": "Gather 3400 science"
+    },
+    {
+      "name": "Gather 3450 science"
+    },
+    {
+      "name": "Gather 3500 science"
+    },
+    {
+      "name": "Gather 3550 science"
+    },
+    {
+      "name": "Gather 3600 science"
+    },
+    {
+      "name": "Gather 3650 science"
+    },
+    {
+      "name": "Gather 3700 science"
+    },
+    {
+      "name": "Gather 3750 science"
+    },
+    {
+      "name": "Gather 3800 science"
+    },
+    {
+      "name": "Gather 3850 science"
+    },
+    {
+      "name": "Gather 3900 science"
+    },
+    {
+      "name": "Gather 3950 science"
+    },
+    {
+      "name": "Gather 4000 science"
+    },
+    {
+      "name": "Gather 4050 science"
+    },
+    {
+      "name": "Gather 4100 science"
+    },
+    {
+      "name": "Gather 4150 science"
+    },
+    {
+      "name": "Gather 4200 science"
+    },
+    {
+      "name": "Gather 4250 science"
+    },
+    {
+      "name": "Gather 4300 science"
+    },
+    {
+      "name": "Gather 4350 science"
+    },
+    {
+      "name": "Gather 4400 science"
+    },
+    {
+      "name": "Gather 4450 science"
+    },
+    {
+      "name": "Gather 4500 science"
+    },
+    {
+      "name": "Gather 4550 science"
+    },
+    {
+      "name": "Gather 4600 science"
+    },
+    {
+      "name": "Gather 4650 science"
+    },
+    {
+      "name": "Gather 4700 science"
+    },
+    {
+      "name": "Gather 4750 science"
+    },
+    {
+      "name": "Gather 4800 science"
+    },
+    {
+      "name": "Gather 4850 science"
+    },
+    {
+      "name": "Gather 4900 science"
+    },
+    {
+      "name": "Gather 4950 science"
+    },
+    {
+      "name": "Gather 5000 science"
+    },
+    {
+      "name": "Gather 5050 science"
+    },
+    {
+      "name": "Gather 5100 science"
+    },
+    {
+      "name": "Gather 5150 science"
+    },
+    {
+      "name": "Gather 5200 science"
+    },
+    {
+      "name": "Gather 5250 science"
+    },
+    {
+      "name": "Gather 5300 science"
+    },
+    {
+      "name": "Gather 5350 science"
+    },
+    {
+      "name": "Gather 5400 science"
+    },
+    {
+      "name": "Gather 5450 science"
+    },
+    {
+      "name": "Gather 5500 science"
+    },
+    {
+      "name": "Gather 5550 science"
+    },
+    {
+      "name": "Gather 5600 science"
+    },
+    {
+      "name": "Gather 5650 science"
+    },
+    {
+      "name": "Gather 5700 science"
+    },
+    {
+      "name": "Gather 5750 science"
+    },
+    {
+      "name": "Gather 5800 science"
+    },
+    {
+      "name": "Gather 5850 science"
+    },
+    {
+      "name": "Gather 5900 science"
+    },
+    {
+      "name": "Gather 5950 science"
+    },
+    {
+      "name": "Gather 6000 science"
+    },
+    {
+      "name": "Gather 6050 science"
+    },
+    {
+      "name": "Gather 6100 science"
+    },
+    {
+      "name": "Gather 6150 science"
+    },
+    {
+      "name": "Gather 6200 science"
+    },
+    {
+      "name": "Gather 6250 science"
+    },
+    {
+      "name": "Gather 6300 science"
+    },
+    {
+      "name": "Gather 6350 science"
+    },
+    {
+      "name": "Gather 6400 science"
+    },
+    {
+      "name": "Gather 6450 science"
+    },
+    {
+      "name": "Gather 6500 science"
+    },
+    {
+      "name": "Gather 6550 science"
+    },
+    {
+      "name": "Gather 6600 science"
+    },
+    {
+      "name": "Gather 6650 science"
+    },
+    {
+      "name": "Gather 6700 science"
+    },
+    {
+      "name": "Gather 6750 science"
+    },
+    {
+      "name": "Gather 6800 science"
+    },
+    {
+      "name": "Gather 6850 science"
+    },
+    {
+      "name": "Gather 6900 science"
+    },
+    {
+      "name": "Gather 6950 science"
+    },
+    {
+      "name": "Gather 7000 science"
+    },
+    {
+      "name": "Gather 7050 science"
+    },
+    {
+      "name": "Gather 7100 science"
+    },
+    {
+      "name": "Gather 7150 science"
+    },
+    {
+      "name": "Gather 7200 science"
+    },
+    {
+      "name": "Gather 7250 science"
+    },
+    {
+      "name": "Gather 7300 science"
+    },
+    {
+      "name": "Gather 7350 science"
+    },
+    {
+      "name": "Gather 7400 science"
+    },
+    {
+      "name": "Gather 7450 science"
+    },
+    {
+      "name": "Gather 7500 science"
+    },
+    {
+      "name": "Gather 7550 science"
+    },
+    {
+      "name": "Gather 7600 science"
+    },
+    {
+      "name": "Gather 7650 science"
+    },
+    {
+      "name": "Gather 7700 science"
+    },
+    {
+      "name": "Gather 7750 science"
+    },
+    {
+      "name": "Gather 7800 science"
+    },
+    {
+      "name": "Gather 7850 science"
+    },
+    {
+      "name": "Gather 7900 science"
+    },
+    {
+      "name": "Gather 7950 science"
+    },
+    {
+      "name": "Gather 8000 science"
+    },
+    {
+      "name": "Gather 8050 science"
+    },
+    {
+      "name": "Gather 8100 science"
+    },
+    {
+      "name": "Gather 8150 science"
+    },
+    {
+      "name": "Gather 8200 science"
+    },
+    {
+      "name": "Gather 8250 science"
+    },
+    {
+      "name": "Gather 8300 science"
+    },
+    {
+      "name": "Gather 8350 science"
+    },
+    {
+      "name": "Gather 8400 science"
+    },
+    {
+      "name": "Gather 8450 science"
+    },
+    {
+      "name": "Gather 8500 science"
+    },
+    {
+      "name": "Gather 8550 science"
+    },
+    {
+      "name": "Gather 8600 science"
+    },
+    {
+      "name": "Gather 8650 science"
+    },
+    {
+      "name": "Gather 8700 science"
+    },
+    {
+      "name": "Gather 8750 science"
+    },
+    {
+      "name": "Gather 8800 science"
+    },
+    {
+      "name": "Gather 8850 science"
+    },
+    {
+      "name": "Gather 8900 science"
+    },
+    {
+      "name": "Gather 8950 science"
+    },
+    {
+      "name": "Gather 9000 science"
+    },
+    {
+      "name": "Gather 9050 science"
+    },
+    {
+      "name": "Gather 9100 science"
+    },
+    {
+      "name": "Gather 9150 science"
+    },
+    {
+      "name": "Gather 9200 science"
+    },
+    {
+      "name": "Gather 9250 science"
+    },
+    {
+      "name": "Gather 9300 science"
+    },
+    {
+      "name": "Gather 9350 science"
+    },
+    {
+      "name": "Gather 9400 science"
+    },
+    {
+      "name": "Gather 9450 science"
+    },
+    {
+      "name": "Gather 9500 science"
+    },
+    {
+      "name": "Gather 9550 science"
+    },
+    {
+      "name": "Gather 9600 science"
+    },
+    {
+      "name": "Gather 9650 science"
+    },
+    {
+      "name": "Gather 9700 science"
+    },
+    {
+      "name": "Gather 9750 science"
+    },
+    {
+      "name": "Gather 9800 science"
+    },
+    {
+      "name": "Gather 9850 science"
+    },
+    {
+      "name": "Gather 9900 science"
+    },
+    {
+      "name": "Gather 9950 science"
+    },
+    {
+      "name": "Gather 10000 science"
+    },
+    {
+      "name": "Gather 10050 science"
+    },
+    {
+      "name": "Gather 10100 science"
+    },
+    {
+      "name": "Gather 10150 science"
+    },
+    {
+      "name": "Gather 10200 science"
+    },
+    {
+      "name": "Gather 10250 science"
+    },
+    {
+      "name": "Gather 10300 science"
+    },
+    {
+      "name": "Gather 10350 science"
+    },
+    {
+      "name": "Gather 10400 science"
+    },
+    {
+      "name": "Gather 10450 science"
+    },
+    {
+      "name": "Gather 10500 science"
+    },
+    {
+      "name": "Gather 10550 science"
+    },
+    {
+      "name": "Gather 10600 science"
+    },
+    {
+      "name": "Gather 10650 science"
+    },
+    {
+      "name": "Gather 10700 science"
+    },
+    {
+      "name": "Gather 10750 science"
+    },
+    {
+      "name": "Gather 10800 science"
+    },
+    {
+      "name": "Gather 10850 science"
+    },
+    {
+      "name": "Gather 10900 science"
+    },
+    {
+      "name": "Gather 10950 science"
+    },
+    {
+      "name": "Gather 11000 science"
+    },
+    {
+      "name": "Gather 11050 science"
+    },
+    {
+      "name": "Gather 11100 science"
+    },
+    {
+      "name": "Gather 11150 science"
+    },
+    {
+      "name": "Gather 11200 science"
+    },
+    {
+      "name": "Gather 11250 science"
+    },
+    {
+      "name": "Gather 11300 science"
+    },
+    {
+      "name": "Gather 11350 science"
+    },
+    {
+      "name": "Gather 11400 science"
+    },
+    {
+      "name": "Gather 11450 science"
+    },
+    {
+      "name": "Gather 11500 science"
+    },
+    {
+      "name": "Gather 11550 science"
+    },
+    {
+      "name": "Gather 11600 science"
+    },
+    {
+      "name": "Gather 11650 science"
+    },
+    {
+      "name": "Gather 11700 science"
+    },
+    {
+      "name": "Gather 11750 science"
+    },
+    {
+      "name": "Gather 11800 science"
+    },
+    {
+      "name": "Gather 11850 science"
+    },
+    {
+      "name": "Gather 11900 science"
+    },
+    {
+      "name": "Gather 11950 science"
+    },
+    {
+      "name": "Gather 12000 science"
+    },
+    {
+      "name": "Gather 12050 science"
+    },
+    {
+      "name": "Gather 12100 science"
+    },
+    {
+      "name": "Gather 12150 science"
+    },
+    {
+      "name": "Gather 12200 science"
+    },
+    {
+      "name": "Gather 12250 science"
+    },
+    {
+      "name": "Gather 12300 science"
+    },
+    {
+      "name": "Gather 12350 science"
+    },
+    {
+      "name": "Gather 12400 science"
+    },
+    {
+      "name": "Gather 12450 science"
+    },
+    {
+      "name": "Gather 12500 science"
+    },
+    {
+      "name": "Gather 12550 science"
+    },
+    {
+      "name": "Gather 12600 science"
+    },
+    {
+      "name": "Gather 12650 science"
+    },
+    {
+      "name": "Gather 12700 science"
+    },
+    {
+      "name": "Gather 12750 science"
+    },
+    {
+      "name": "Gather 12800 science"
+    },
+    {
+      "name": "Gather 12850 science"
+    },
+    {
+      "name": "Gather 12900 science"
+    },
+    {
+      "name": "Gather 12950 science"
+    },
+    {
+      "name": "Gather 13000 science"
+    },
+    {
+      "name": "Gather 13050 science"
+    },
+    {
+      "name": "Gather 13100 science"
+    },
+    {
+      "name": "Gather 13150 science"
+    },
+    {
+      "name": "Gather 13200 science"
+    },
+    {
+      "name": "Gather 13250 science"
+    },
+    {
+      "name": "Gather 13300 science"
+    },
+    {
+      "name": "Gather 13350 science"
+    },
+    {
+      "name": "Gather 13400 science"
+    },
+    {
+      "name": "Gather 13450 science"
+    },
+    {
+      "name": "Gather 13500 science"
+    },
+    {
+      "name": "Gather 13550 science"
+    },
+    {
+      "name": "Gather 13600 science"
+    },
+    {
+      "name": "Gather 13650 science"
+    },
+    {
+      "name": "Gather 13700 science"
+    },
+    {
+      "name": "Gather 13750 science"
+    },
+    {
+      "name": "Gather 13800 science"
+    },
+    {
+      "name": "Gather 13850 science"
+    },
+    {
+      "name": "Gather 13900 science"
+    },
+    {
+      "name": "Gather 13950 science"
+    },
+    {
+      "name": "Gather 14000 science"
+    },
+    {
+      "name": "Gather 14050 science"
+    },
+    {
+      "name": "Gather 14100 science"
+    },
+    {
+      "name": "Gather 14150 science"
+    },
+    {
+      "name": "Gather 14200 science"
+    },
+    {
+      "name": "Gather 14250 science"
+    },
+    {
+      "name": "Gather 14300 science"
+    },
+    {
+      "name": "Gather 14350 science"
+    },
+    {
+      "name": "Gather 14400 science"
+    },
+    {
+      "name": "Gather 14450 science"
+    },
+    {
+      "name": "Gather 14500 science"
+    },
+    {
+      "name": "Gather 14550 science"
+    },
+    {
+      "name": "Gather 14600 science"
+    },
+    {
+      "name": "Gather 14650 science"
+    },
+    {
+      "name": "Gather 14700 science"
+    },
+    {
+      "name": "Gather 14750 science"
+    },
+    {
+      "name": "Gather 14800 science"
+    },
+    {
+      "name": "Gather 14850 science"
+    },
+    {
+      "name": "Gather 14900 science"
+    },
+    {
+      "name": "Gather 14950 science"
+    },
+    {
+      "name": "Gather 15000 science",
+      "victory": true
+    }
+  ]
 }
-
